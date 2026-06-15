@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "async-jobq"
+version = "0.1.0"
+description = "An asyncio job queue with a bounded worker pool, priorities, retries and backoff."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sivu Sam" }]
+keywords = ["asyncio", "queue", "worker-pool", "concurrency", "retries", "backoff"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["async_jobq*"]
